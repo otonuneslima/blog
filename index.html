@@ -3,12 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Teste Inicial | Blog</title>
-  <meta name="description" content="Teste inicial de publicação no GitHub Pages." />
+  <title>Oto Lima | Engenharia, Projetos & Soluções Práticas</title>
+  <meta name="description" content="Documentação técnica de projetos, arquitetura e resolução passo a passo de problemas reais do dia a dia." />
   <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://otonuneslima.github.io/blog/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Oto Lima | Engenharia, Projetos & Soluções Práticas" />
+  <meta property="og:description" content="Projetos documentados e guias passo a passo para resolver problemas técnicos reais." />
+  <meta property="og:url" content="https://otonuneslima.github.io/blog/" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <h1>Blog no GitHub Pages — Teste Inicial</h1>
-  <p>Se você está vendo esta página, a publicação funcionou.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="brand"><a href="./">Oto Lima • DevNotes</a></p>
+        <p class="tagline">Documentação de projetos e troubleshooting passo a passo</p>
+      </div>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="./">Início</a></li>
+          <li><a href="https://github.com/otonuneslima" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Engenharia na prática: projetos documentados e problemas resolvidos</h1>
+      <p>
+        Repositório técnico de soluções construídas no dia a dia. Cada registro detalha o contexto,
+        a investigação da causa raiz e o passo a passo validado para compartilhar conhecimento com a comunidade.
+      </p>
+    </section>
+
+    <section class="controls-bar" aria-label="Filtros de pesquisa">
+      <input type="search" id="busca-texto" class="search-input" placeholder="Buscar por palavra-chave, erro ou tecnologia..." aria-label="Buscar artigos" />
+      <select id="filtro-categoria" class="filter-select" aria-label="Filtrar por categoria">
+        <option value="todos">Todas as categorias</option>
+        <option value="projeto">Projetos</option>
+        <option value="troubleshooting">Passo a Passo</option>
+      </select>
+    </section>
+
+    <section aria-label="Lista de artigos e projetos">
+      <div class="grid" id="lista-conteudos"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Oto Nunes Lima • Documentação Técnica</p>
+      <p>Construído com HTML, CSS e JS puros</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

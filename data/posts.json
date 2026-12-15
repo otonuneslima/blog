@@ -1,0 +1,22 @@
+[
+  {
+    "titulo": "Resolvendo Falhas de Deploy e Cache em Ambientes Estáticos",
+    "resumo": "Sintoma, investigação passo a passo, correção definitiva e checklist de prevenção para evitar regressões em publicações web.",
+    "categoria": "troubleshooting",
+    "categoriaLabel": "Passo a Passo",
+    "data": "2026-12-14",
+    "dataFormatada": "14/12/2026",
+    "tempoLeitura": "3 min",
+    "url": "posts/exemplo-deploy.html"
+  },
+  {
+    "titulo": "Arquitetura de Blog Técnico Leve com Hospedagem Gratuita",
+    "resumo": "Como estruturar um portfólio de engenharia sem frameworks pesados, com alta pontuação de performance, SEO e segurança.",
+    "categoria": "projeto",
+    "categoriaLabel": "Projeto",
+    "data": "2026-12-14",
+    "dataFormatada": "14/12/2026",
+    "tempoLeitura": "4 min",
+    "url": "posts/exemplo-deploy.html"
+  }
+]
